@@ -1,0 +1,42 @@
+services:
+  - type: worker
+    name: rescue-monitor
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: WATCH_ADDRESS
+        sync: false
+      - key: TG_TOKEN
+        sync: false
+      - key: TG_CHAT_ID
+        sync: false
+      - key: ETH_RPC
+        sync: false
+      - key: ETH_USDT
+        sync: false
+      - key: BASE_RPC
+        sync: false
+      - key: BASE_USDT
+        sync: false
+      - key: OP_RPC
+        sync: false
+      - key: OP_USDT
+        sync: false
+      - key: HYPER_RPC
+        sync: false
+      - key: HYPER_USDT
+        sync: false
+      - key: BNB_RPC
+        sync: false
+      - key: BNB_USDT
+        sync: false
+      - key: ROBIN_RPC
+        sync: false
+      - key: ROBIN_CHAIN_ID
+        sync: false
+      - key: ROBIN_USDT
+        sync: false
+      - key: POLL_MS
+        value: "15000"
